@@ -3,11 +3,11 @@ Collaborator: Account, QR code<br />
 Responsibilities: Represent user, Has an account, has collection of QR codes<br />
 
 # Class: QR code
-Collaborator: Comment, photo, location<br />
-Responsibilities: Represents QR code, has comments, has photo, has location<br />
+Collaborator: Comment, Photo, Location, Scanner<br />
+Responsibilities: Represents QR code, has comments, has photo, has location, put into game through scanner<br />
 
 # Class: Map
-Collaborator: location<br />
+Collaborator: Location<br />
 Responsibilities: Represent map, has locations had by QR codes<br />
 
 # Class: Leaderboard
