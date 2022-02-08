@@ -20,11 +20,29 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 
 ### Page list
 * Tabs
-  * Scan button
-  * Profile
+  * Dashboard
+  * Scan
+  * Profile + Inventory: your information + list of stuff you scan
+  * Explore
+* Login
+  * QR-based login
+  * Register (just prompt a username)
 * Dashboard
   * Forest view (IDEA)
-  * 
+* Scan
+  * Camera view: scan qr code
+  * After scan:
+    * Score calculated
+    * Prompt geolocation
+    * Prompt photos of location
+    * Prompt name of QR
+* Inventory
+  * list captured QR codes
+    * sort by points
+  * remove QR codes
+  * show number of qr codes
+    
+
 
 
 
