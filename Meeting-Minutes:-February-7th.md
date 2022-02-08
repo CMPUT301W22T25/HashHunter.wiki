@@ -13,7 +13,7 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 ## Tasks
 1. Product Backlog: Juan, Gurveer
 2. User Interface Mockups and Storyboard Sequences: Dimas, Aagaman
-3. Object-Oriented Analysis: Aaron, Stewart
+3. Object-Oriented Analysis: Aaron, Stuart
 4. Tool use: Everyone
 
 ## UI 
