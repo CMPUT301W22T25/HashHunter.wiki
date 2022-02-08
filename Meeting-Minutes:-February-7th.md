@@ -15,3 +15,9 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 2. User Interface Mockups and Storyboard Sequences: Dimas, Aagaman
 3. Object-Oriented Analysis: Aaron, Stewart
 4. Tool use: Everyone
+
+## Questions:
+1. CRC, UML, or both?
+2. Reference the repo?
+3. Communicating on GitHub?
+4. How to list GitHub?
