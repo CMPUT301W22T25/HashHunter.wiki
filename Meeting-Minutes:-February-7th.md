@@ -43,14 +43,15 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
     * sort by points
   * remove QR codes
   * show number of qr codes
+  * show total points
+* QR-code page (Stuart)
+  * Show information about the QR code
   * comment on QR codes
 * Explore (Gurveer)
   * leaderboard
   * search username
 * Map (Aaron)
   * show nearby QR codes
-* QR-code page (Stuart)
-  * Show information about the QR code
     
 ## Questions:
 1. CRC, UML, or both?
