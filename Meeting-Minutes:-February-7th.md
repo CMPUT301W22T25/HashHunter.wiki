@@ -24,30 +24,30 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
   * Scan
   * Profile: your information + list of stuff you scan
   * Explore: map view
-* Login
+* Login (Juan)
   * QR-based login
   * Register (just prompt a username)
 * Dashboard
   * Forest view (IDEA)
-* Scan
+* Scan (Aagaman)
   * Camera view: scan qr code
   * After scan:
     * Score calculated
     * Prompt geolocation
     * Prompt photos of location
     * Prompt name of QR
-* Profile
+* Profile (Dimas)
   * list captured QR codes
     * sort by points
   * remove QR codes
   * show number of qr codes
   * comment on QR codes
-* Explore
+* Explore (Gurveer)
   * leaderboard
   * search username
 * Map 
   * show nearby QR codes
-* QR-code page
+* QR-code page (Stuart)
   * Show information about the QR code
     
 ## Questions:
