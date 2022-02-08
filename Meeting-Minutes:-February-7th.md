@@ -22,7 +22,7 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 * Tabs
   * Dashboard
   * Scan
-  * Profile + Inventory: your information + list of stuff you scan
+  * Profile: your information + list of stuff you scan
   * Explore: map view
 * Login
   * QR-based login
@@ -47,11 +47,9 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
   * search username
 * Map 
   * show nearby QR codes
+* QR-code page
+  * Show information about the QR code
     
-
-
-
-
 ## Questions:
 1. CRC, UML, or both?
 2. Reference the repo?
