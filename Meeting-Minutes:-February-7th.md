@@ -3,6 +3,7 @@
 * ~
 ## Agenda
 * Split tasks for Project Part 2
+* Work on CRC cards, UI, backlog
 ## Participants
 Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 
