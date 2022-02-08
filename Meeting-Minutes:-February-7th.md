@@ -45,7 +45,7 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 * Explore (Gurveer)
   * leaderboard
   * search username
-* Map 
+* Map (Aaron)
   * show nearby QR codes
 * QR-code page (Stuart)
   * Show information about the QR code
