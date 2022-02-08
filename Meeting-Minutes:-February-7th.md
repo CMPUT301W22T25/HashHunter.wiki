@@ -23,7 +23,7 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
   * Dashboard
   * Scan
   * Profile + Inventory: your information + list of stuff you scan
-  * Explore
+  * Explore: map view
 * Login
   * QR-based login
   * Register (just prompt a username)
@@ -36,11 +36,17 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
     * Prompt geolocation
     * Prompt photos of location
     * Prompt name of QR
-* Inventory
+* Profile
   * list captured QR codes
     * sort by points
   * remove QR codes
   * show number of qr codes
+  * comment on QR codes
+* Explore
+  * leaderboard
+  * search username
+* Map 
+  * show nearby QR codes
     
 
 
