@@ -14,6 +14,6 @@ Responsibilities: Represent map, has locations had by QR codes<br />
 Collaborator: Account<br />
 Responsibility: Represent leaderboard, has collection of accounts sorted by ranking<br />
 
-# Class Photo:
+# Class: Photo
 Collaborator: QR code<br />
 Responsibility: represent photo had by a QR code<br />
