@@ -4,7 +4,7 @@
 ## Agenda
 * Split tasks for Project Part 2
 ## Participants
-Dimas, Aagaman, Aaron, Gurveer, Stewart, Juan
+Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 
 ***
 
