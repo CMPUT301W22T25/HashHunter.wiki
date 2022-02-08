@@ -16,6 +16,18 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 3. Object-Oriented Analysis: Aaron, Stewart
 4. Tool use: Everyone
 
+## UI 
+
+### Page list
+* Tabs
+  * Scan button
+  * Profile
+* Dashboard
+  * Forest view (IDEA)
+  * 
+
+
+
 ## Questions:
 1. CRC, UML, or both?
 2. Reference the repo?
