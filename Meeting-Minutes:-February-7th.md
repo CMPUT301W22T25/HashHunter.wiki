@@ -23,7 +23,8 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
   * Dashboard
   * Scan
   * Profile: your information + list of stuff you scan
-  * Explore: map view
+  * Explore: leaderboard & search
+  * Map page
 * Login (Juan)
   * QR-based login
   * Register (just prompt a username)
