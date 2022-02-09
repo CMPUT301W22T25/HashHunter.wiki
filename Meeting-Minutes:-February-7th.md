@@ -1,6 +1,6 @@
 # Overview
 ## TLDR
-* ~
+* Find list of UI pages below
 ## Agenda
 * Split tasks for Project Part 2
 * Work on CRC cards, UI, backlog
