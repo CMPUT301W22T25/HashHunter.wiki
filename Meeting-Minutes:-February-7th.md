@@ -59,3 +59,4 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 3. Communicating on GitHub?
 4. How to list GitHub?
 5. US 01.01.01, what do those numbers mean?
+6. Do admin task really need to be done inside the app?
