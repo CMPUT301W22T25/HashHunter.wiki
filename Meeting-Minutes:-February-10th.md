@@ -15,7 +15,9 @@ Gurveer, Stuart, Juan, Dimas, Aagaman, Aaron
   * Q: can we mix view and controller in one class?
 * Product backlog
   * need to make issue instead of notes
-  * add table on wiki
-
+  * can add table to do the points
+  * references: 
+    * https://github.com/abramhindle/ExampleProject/issues
+    * https://github.com/CMPUT301F21T02
 
 
