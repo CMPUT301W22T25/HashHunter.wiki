@@ -16,6 +16,6 @@ Gurveer, Stuart, Juan, Dimas, Aagaman, Aaron
 * Product backlog
   * need to make issue instead of notes
 * CRC
-  * Add controller classes for views
+  * Add controller classes to follow MVC
 
 
