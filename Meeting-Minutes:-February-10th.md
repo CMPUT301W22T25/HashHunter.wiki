@@ -15,5 +15,7 @@ Gurveer, Stuart, Juan, Dimas, Aagaman, Aaron
   * Q: can we mix view and controller in one class?
 * Product backlog
   * need to make issue instead of notes
+* CRC
+  * Add controller classes for views
 
 
