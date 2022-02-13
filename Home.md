@@ -10,8 +10,8 @@
 
 ***
 
-#  [Project Part 2 Submission](https://github.com/CMPUT301W22T25/HashHunter/wiki/User-Stories)
-1. Product Backlog
+#  Project Part 2 Submission
+1. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/wiki/User-Stories)
 2. [UI Mockup and Storyboard Sequences](https://github.com/CMPUT301W22T25/HashHunter/wiki/UI-and-Storyboard)
 3. Object-oriented analysis
 4. Tools used: Figma, draw.io, Github Wiki, Github Projects
