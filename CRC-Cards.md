@@ -85,13 +85,15 @@
 		- Search a location
 		- Link to corresponding CodeActivity page
 # ProfileActivity (View for profile)
-	- Collaborator: Player, GameCode, Scanner
+	- Collaborator: Player, GameCode, Scanner, Owner
 	- Responsibilities
 		- Display information about player
 		- Link to corresponding CodeActivity page
 		- Generate status QR code to link to profile
+		- Option to delete player if owner
 # CodeActivity (controller/view for QR code model)
 	- Collaborator: GameCode, Photo, Location
 	- Responsibilities
 		- Display information about GameCode
 		- Add comment to a GameCode
+		- Option to delete GameCode if owner
