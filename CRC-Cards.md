@@ -84,14 +84,14 @@
 		- Display GameCode in a certain area
 		- Search a location
 		- Link to corresponding CodeActivity page
-# ProfileActivity (View for profile)
+# ProfileActivity (View for player)
 	- Collaborator: Player, GameCode, Scanner, Owner
 	- Responsibilities
 		- Display information about player
 		- Link to corresponding CodeActivity page
 		- Generate status QR code to link to profile
 		- Option to delete player if owner
-# CodeActivity (controller/view for QR code model)
+# CodeActivity (controller/view for GameCode)
 	- Collaborator: GameCode, Photo, Location
 	- Responsibilities
 		- Display information about GameCode
