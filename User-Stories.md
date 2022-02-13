@@ -1,6 +1,5 @@
 <h1> First Part of the Project </h1>
 
-<div id="table">
 
 |Story|Description|Points|Risk Level|
 |-----|-----------|:------:|:----------:|
@@ -20,13 +19,12 @@
 |US 03.0X.01|As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.|8|High|
 |US 04.01.01|As a player, I want a profile with a unique username and my contact information.|3|Medium|
 |US 04.0X.01|As a player, I do not want to log into my application using a username and password as my device can identify me.|10|High|
-</div>
+
 
 <h1> Second Part of the Project </h1> 
 
-<div>
 
-|<div style="width:300px">Story</div>|Description|Points|Risk Level|
+|Story|Description|Points|Risk Level|
 |-----|-----------|------|----------|
 |US 05.01.01|As a player, I want to search for other players by username.|2|Medium|
 |US 05.0X.01|As a player, I want to search for nearby QR codes by using geolocation.|11|High|
@@ -41,4 +39,3 @@
 |US 09.0X.01|As an owner, I want to be able to delete players.|1|Low|
 |US 09.0X.01|As an owner, I don’t want to store big images online.|2|Low|
 
-</div>
