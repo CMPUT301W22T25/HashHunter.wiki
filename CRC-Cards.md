@@ -26,6 +26,9 @@
 	- Collaborator: Player, LoginActivity, RegisterActivity, Scanner
 	- Responsibilities
 		- Let player access their account
+# ProfileCode (Controller for player profile)
+	- Collaborator: Player, Scanner
+	- Responsibilities
 		- Generate status QR code to link to player profile
 # Comment (Model for comment)
 	- Collaborator: Player, GameCode, CodeActivity
@@ -89,7 +92,7 @@
 		- Search a location
 		- Link to corresponding CodeActivity page
 # ProfileActivity (View/Controller for player)
-	- Collaborator: Player, GameCode, Scanner, Owner
+	- Collaborator: Player, GameCode, Scanner, Owner, ProfileCode
 	- Responsibilities
 		- Display information about player
 		- Link to corresponding CodeActivity page
