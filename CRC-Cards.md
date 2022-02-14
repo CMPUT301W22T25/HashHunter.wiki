@@ -1,16 +1,16 @@
-# Player
+# Player (model for user)
 	- Collaborator: PlayerList, GameCode, ProfileActivity, ScanSubmitActivity
 	- Responsibilities
 		- Keep collections of Codes of user
 		- Keep information about a user
 		- Store login QR code to connect to Player
 		- Store status QR code to show player profile
-# Owner
+# Owner (model for owner)
 	- Collaborator: PlayerList, GameCode, ProfileActivity, ScanSubmitActivity
 	- Responsibilities
 		- Is a player
 		- Delete QR codes, players
-# PlayerList
+# PlayerList (model for Player list)
 	- Collaborator: Player, SearchActivity, ExploreActivity
 	- Responsibilities
 		- Keep a list of players
@@ -27,62 +27,62 @@
 	- Responsibilities
 		- Let player access their account
 		- Generate status QR code to link to player profile
-# Comment
+# Comment (model for comment)
 	- Collaborator: Player, GameCode, CodeActivity
 	- Responsibilities
 		- Represents a comment made by a player
-# Photo
+# Photo (model for photo)
 	- Collaborator: GameCode, CodeActivity
 	- Responsibilities
 		- Represent an image associated with a QR code
-# Location
+# Location (Model for location)
 	- Collaborator: GameCode, MapActivity, CodeActivity
 	- Responsibilities
 		- Represent a geolocation in the real world
-# Scanner
+# Scanner (Model for Scanner)
 	- Collaborator: ScanActivity
 	- Responsibilities
 		- Read QR code and determine type of qr code
 		- Compute score if QR code not for login/status
 		- Send results/score to ScanActivity, LoginActivity, or ProfileActivity depending
-# LoginActivity
+# LoginActivity (View for login)
 	- Collaborator: PlayerCode, Player, Scanner
 	- Responsibilities
 		- Log a player into the app
-# RegisterAvtivity
+# RegisterAvtivity (Vuew to register new player)
 	- Collaborator: PlayerCode, Player
 	- Responsibilities
 		- Generate a unique code for a player, save to device
 		- Generate a player object
 		- Log a player into the app
-# DashboardActivity
+# DashboardActivity (Main view for navigation)
 	- Collaborator: Player
 	- Responsibilities
 		- Summarize Player info
 		- Navigation to other pages
-# ExploreActivity
+# ExploreActivity (View for PlayerList with leaderboard)
 	- Collaborator: PlayerList
 	- Responsibilities
 		- Display global leaderboard in different categories
 		- Estimate a player's standing globally in different categories
-# SearchActivity
+# SearchActivity (View for PlayerList after search)
 	- Collaborator: PlayerList
 	- Responsibilities
 		- Show search result from ExploreActivity
 		- link to each player's ProfileActivity
-# ScanActivity
+# ScanActivity (View/Controller for Scanner)
 	- Collaborator: ScanSubmitActivity, GameCode, Scanner
 	- Responsibilities
 		- Connect camera/gallery and send information to Scanner
 		- Display calculated points
 		- Send Code information to ScanSubmitActivity 
-# ScanSubmitActivity
+# ScanSubmitActivity (View/Controller for Scanner)
 	- Collaborator: ScanActivity, GameCode, Player, ProfileActivity
 	- Responsibilities
 		- Prompt users for more information about the code if applicable
 		- Create GameCode object if unique and assign to the player
 		- Show profile if status QR code
-# MapActivity
+# MapActivity (View to show GameCode Locations)
 	- Collaborator: GameCode
 	- Responsibilities
 		- Display GameCode in a certain area
