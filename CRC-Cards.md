@@ -27,6 +27,10 @@
 	- Responsibilities
 		- Let player access their account
 		- Generate status QR code to link to player profile
+# Comment
+	- Collaborator: Player, GameCode, CodeActivity
+	- Responsibilities
+		- Represents a comment made by a player
 # Photo
 	- Collaborator: GameCode, CodeActivity
 	- Responsibilities
