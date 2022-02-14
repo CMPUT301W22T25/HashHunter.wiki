@@ -5,12 +5,12 @@
 		- Keep information about a user
 		- Store login QR code to connect to Player
 		- Store status QR code to show player profile
-# Owner (model for owner)
+# Owner (Model for Owner)
 	- Collaborator: PlayerList, GameCode, ProfileActivity, ScanSubmitActivity
 	- Responsibilities
 		- Is a player
 		- Delete QR codes, players
-# PlayerList (model for Player list)
+# PlayerList (Model for Player list)
 	- Collaborator: Player, SearchActivity, ExploreActivity
 	- Responsibilities
 		- Keep a list of players
@@ -27,7 +27,7 @@
 	- Responsibilities
 		- Let player access their account
 		- Generate status QR code to link to player profile
-# Comment (model for comment)
+# Comment (Model for comment)
 	- Collaborator: Player, GameCode, CodeActivity
 	- Responsibilities
 		- Represents a comment made by a player
@@ -49,7 +49,7 @@
 	- Collaborator: PlayerCode, Player, Scanner
 	- Responsibilities
 		- Log a player into the app
-# RegisterAvtivity (Vuew to register new player)
+# RegisterAvtivity (View to register new player)
 	- Collaborator: PlayerCode, Player
 	- Responsibilities
 		- Generate a unique code for a player, save to device
