@@ -1,4 +1,4 @@
-# Player (model for User)
+# Player (Model for User)
 	- Collaborator: PlayerList, GameCode, ProfileActivity, ScanSubmitActivity
 	- Responsibilities
 		- Keep collections of Codes of user
@@ -82,20 +82,20 @@
 		- Prompt users for more information about the code if applicable
 		- Create GameCode object if unique and assign to the player
 		- Show profile if status QR code
-# MapActivity (View to show GameCode Locations)
+# MapActivity (View/Controller to show GameCode Locations)
 	- Collaborator: GameCode
 	- Responsibilities
 		- Display GameCode in a certain area
 		- Search a location
 		- Link to corresponding CodeActivity page
-# ProfileActivity (View for player)
+# ProfileActivity (View/Controller for player)
 	- Collaborator: Player, GameCode, Scanner, Owner
 	- Responsibilities
 		- Display information about player
 		- Link to corresponding CodeActivity page
 		- Generate status QR code to link to profile
 		- Option to delete player if owner
-# CodeActivity (controller/view for GameCode)
+# CodeActivity (Controller/view for GameCode)
 	- Collaborator: GameCode, Photo, Location
 	- Responsibilities
 		- Display information about GameCode
