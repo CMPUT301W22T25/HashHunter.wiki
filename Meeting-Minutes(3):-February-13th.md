@@ -1,6 +1,6 @@
 # Overview
 ## TLDR
-* ~
+* Final check before project part 2 deadline
 ## Agenda
 * Weekly update
 ## Participants
