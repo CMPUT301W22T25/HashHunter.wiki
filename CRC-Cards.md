@@ -31,7 +31,7 @@
 	- Collaborator: Player, GameCode, CodeActivity
 	- Responsibilities
 		- Represents a comment made by a player
-# Photo (model for photo)
+# Photo (Model for photo)
 	- Collaborator: GameCode, CodeActivity
 	- Responsibilities
 		- Represent an image associated with a QR code
