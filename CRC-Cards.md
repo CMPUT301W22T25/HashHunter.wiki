@@ -1,4 +1,4 @@
-# Player (model for user)
+# Player (model for User)
 	- Collaborator: PlayerList, GameCode, ProfileActivity, ScanSubmitActivity
 	- Responsibilities
 		- Keep collections of Codes of user
