@@ -1,0 +1,21 @@
+# Overview
+## TLDR
+* ~
+## Agenda
+* Work on CRC cards, UML, 
+## Participants
+Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
+
+***
+
+# Project Part 2
+
+## Tasks
+UML: Everyone
+
+## UML
+Convert CRC cards into UML diagram format 
+
+## Design choices
+GameCode - should we have one photo for a QRcode that is set by the first person who finds the code or should it be a collection of photos that gets added on to by subsequent finders of the code
+-Should we have multiple players share the same QR Code
