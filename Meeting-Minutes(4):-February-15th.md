@@ -26,5 +26,7 @@ Convert CRC cards into UML diagram format
 ## Code Tasks
 * Major areas people are working on
 * Juan - Profile
-* Gurveer - GameCode
+* Gurveer and Dimas- GameCode
 * Stuart - Scanner
+* Aaron - Player Class
+* Aagaman - Early Activities
