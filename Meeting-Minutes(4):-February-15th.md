@@ -23,3 +23,8 @@ Convert CRC cards into UML diagram format
 * Scanner - only attached to gameCode? also figure out implementation and how it works possibly using 3rd party
 * Android Project - firebase implementation early on to avoid problems
 * Firebase - store players and QR codes 
+## Code Tasks
+* Major areas people are working on
+* Juan - Profile
+* Gurveer - GameCode
+* Stuart - Scanner
