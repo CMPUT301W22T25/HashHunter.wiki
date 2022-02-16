@@ -42,7 +42,7 @@
 	- Responsibilities
 		- Represent a geolocation in the real world
 # Scanner (Model for Scanner)
-	- Collaborator: ScanActivity
+	- Collaborator: ScanActivity, LoginActivity, ProfileActivity
 	- Responsibilities
 		- Read QR code and determine type of qr code
 		- Compute score if QR code not for login/status
