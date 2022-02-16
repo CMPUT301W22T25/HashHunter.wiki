@@ -20,7 +20,6 @@
 	- Collaborator: Player, Photo, Location, ScanSubmitActivity, MapActivity, ProfileActivity, CodeActivity
 	- Responsibilities
 		- Keep tracks information about a QR code
-		- Calculate points of a QR code 
 		- Store comments for a QR code
 # PlayerCode (Controller for player)
 	- Collaborator: Player, LoginActivity, RegisterActivity, Scanner
