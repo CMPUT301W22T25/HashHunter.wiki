@@ -31,4 +31,4 @@ Convert CRC cards into UML diagram format
 * Aaron - Player Class
 * Aagaman - Early Activities
 ## Next Meeting
-* Either Monday 9 Pm or Tuesday 7 Pm 
+* Either Monday 9 PM or Tuesday 7 PM
