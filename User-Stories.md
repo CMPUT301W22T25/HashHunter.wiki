@@ -5,20 +5,20 @@
 |-----|-----------|:------:|:----------:|
 |US 01.01.01|As a player, I want to add new QR codes to my account.|4|Low|
 |US 01.02.01|As a player I want to see what QR codes I have added to my account.|2|Low|
-|US 01.0X.01|As a player, I want to see my highest and lowest scoring QR codes.|1|Low|
-|US 01.0X.01|As a player, I want to remove QR codes from my account.|2|Low|
-|US 01.0X.01|As a player, I want to see the sum of scores of QR codes that I have scanned.|1|Low|
-|US 01.0X.01|As a player, I want to see other player’s profiles.|5|High|
-|US 01.0X.01|As a player, I want to see the total number of QR codes that I have scanned.|1|Low|
-|US 02.0X.01|As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.|9|High|
-|US 02.0X.01|As a player, I want to be able to browse QR codes that I own.|1|Low|
-|US 02.0X.01|As a player, I want to be able to comment on QR codes.|2|Low|
-|US 02.0X.01|As a player, I want to be able to browse QR codes that other players have scanned.|7|High|
-|US 02.0X.01|As a player, I want to see that other players have scanned the same QR code.|3|Low|
-|US 03.0X.01|As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.|7|High|
-|US 03.0X.01|As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.|8|High|
+|US 01.01.01|As a player, I want to see my highest and lowest scoring QR codes.|1|Low|
+|US 01.02.01|As a player, I want to remove QR codes from my account.|2|Low|
+|US 01.03.01|As a player, I want to see the sum of scores of QR codes that I have scanned.|1|Low|
+|US 01.04.01|As a player, I want to see other player’s profiles.|5|High|
+|US 01.05.01|As a player, I want to see the total number of QR codes that I have scanned.|1|Low|
+|US 02.01.01|As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.|9|High|
+|US 02.02.01|As a player, I want to be able to browse QR codes that I own.|1|Low|
+|US 02.03.01|As a player, I want to be able to comment on QR codes.|2|Low|
+|US 02.04.01|As a player, I want to be able to browse QR codes that other players have scanned.|7|High|
+|US 02.05.01|As a player, I want to see that other players have scanned the same QR code.|3|Low|
+|US 03.01.01|As a player, I want to be able to generate QR codes so that other players can scan my QR code to see my game status.|7|High|
+|US 03.02.01|As a player, I want to be able to generate a QR code so that I can log in to another device with the same account.|8|High|
 |US 04.01.01|As a player, I want a profile with a unique username and my contact information.|3|Medium|
-|US 04.0X.01|As a player, I do not want to log into my application using a username and password as my device can identify me.|10|High|
+|US 04.02.01|As a player, I do not want to log into my application using a username and password as my device can identify me.|10|High|
 
 
 <h1> Second Part of the Project </h1> 
