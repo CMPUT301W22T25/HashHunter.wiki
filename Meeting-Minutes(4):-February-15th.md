@@ -12,6 +12,7 @@ Dimas, Aagaman, Aaron, Gurveer, Stuart, Juan
 
 ## Tasks
 UML: Everyone
+Code: Start developing app; Start with scanning qr codes
 
 ## UML
 Convert CRC cards into UML diagram format 
