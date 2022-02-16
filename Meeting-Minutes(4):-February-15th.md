@@ -19,3 +19,6 @@ Convert CRC cards into UML diagram format
 ## Design choices
 * GameCode - should we have one photo for a QRcode that is set by the first person who finds the code or should it be a collection of photos that gets added on to by subsequent finders of the code
 * Should we have multiple players share the same QR Code
+* Scanner - only attached to gameCode? also figure out implementation and how it works possibly using 
+* Android Project - firebase implementation early on to avoid problems
+* Firebase - store players and QR codes 
