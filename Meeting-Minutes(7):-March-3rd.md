@@ -9,7 +9,7 @@ Gurveer, Stuart, Juan, Dimas, Aagaman, Aaron
 
 ***
 
-* AAron: Photo, Location classes
+* Aaron: Photo, Location classes
 * Dimas: Scanner, add it to player, fill out the GameCode
 * Stuart: Scanner, add it to player, fill out the GameCode
 * Gurveer: Login Activity
