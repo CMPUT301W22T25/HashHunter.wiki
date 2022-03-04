@@ -9,9 +9,11 @@ Gurveer, Stuart, Juan, Dimas, Aagaman, Aaron
 
 ***
 
-* Aaron: Photo, Location classes
+* Aaron: install testing suite (junit, espresso), make sample test
 * Dimas: Scanner, add it to player, fill out the GameCode
+   * work with camera, create camera and location class
 * Stuart: Scanner, add it to player, fill out the GameCode
+    * integrate scanner, gameCode, and palyer
 * Gurveer: Login Activity
 * Aagaman: Dashboard
 * Juan: Comment class 
