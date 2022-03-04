@@ -15,3 +15,5 @@ Gurveer, Stuart, Juan, Dimas, Aagaman, Aaron
 * Gurveer: Login Activity
 * Aagaman: Dashboard
 * Juan: Comment class 
+## Next Week
+Meet Tuesday at 10:10PM
