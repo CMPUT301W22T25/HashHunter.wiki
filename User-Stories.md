@@ -5,11 +5,11 @@
 |-----|-----------|:------:|:----------:|
 |US 01.01.01|As a player, I want to add new QR codes to my account.|4|Low|
 |US 01.02.01|As a player I want to see what QR codes I have added to my account.|2|Low|
-|US 01.02.01|As a player, I want to remove QR codes from my account.|2|Low|
-|US 01.03.01|As a player, I want to see the sum of scores of QR codes that I have scanned.|1|Low|
-|US 01.04.01|As a player, I want to see other player’s profiles.|5|High|
-|US 01.05.01|As a player, I want to see the total number of QR codes that I have scanned.|1|Low|
-|US 01.06.01|As a player, I want to see my highest and lowest scoring QR codes.|1|Low|
+|US 01.03.01|As a player, I want to remove QR codes from my account.|2|Low|
+|US 01.04.01|As a player, I want to see my highest and lowest scoring QR codes.|1|Low|
+|US 01.05.01|As a player, I want to see the sum of scores of QR codes that I have scanned.|1|Low|
+|US 01.06.01|As a player, I want to see other player’s profiles.|5|High|
+|US 01.07.01|As a player, I want to see the total number of QR codes that I have scanned.|1|Low|
 |US 02.01.01|As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.|9|High|
 |US 02.02.01|As a player, I want to be able to browse QR codes that I own.|1|Low|
 |US 02.03.01|As a player, I want to be able to comment on QR codes.|2|Low|
