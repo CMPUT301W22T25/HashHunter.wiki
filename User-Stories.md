@@ -5,11 +5,11 @@
 |-----|-----------|:------:|:----------:|
 |US 01.01.01|As a player, I want to add new QR codes to my account.|4|Low|
 |US 01.02.01|As a player I want to see what QR codes I have added to my account.|2|Low|
-|US 01.01.01|As a player, I want to see my highest and lowest scoring QR codes.|1|Low|
 |US 01.02.01|As a player, I want to remove QR codes from my account.|2|Low|
 |US 01.03.01|As a player, I want to see the sum of scores of QR codes that I have scanned.|1|Low|
 |US 01.04.01|As a player, I want to see other player’s profiles.|5|High|
 |US 01.05.01|As a player, I want to see the total number of QR codes that I have scanned.|1|Low|
+|US 01.06.01|As a player, I want to see my highest and lowest scoring QR codes.|1|Low|
 |US 02.01.01|As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.|9|High|
 |US 02.02.01|As a player, I want to be able to browse QR codes that I own.|1|Low|
 |US 02.03.01|As a player, I want to be able to comment on QR codes.|2|Low|
@@ -27,15 +27,15 @@
 |Story|Description|Points|Risk Level|
 |-----|-----------|------|----------|
 |US 05.01.01|As a player, I want to search for other players by username.|2|Medium|
-|US 05.0X.01|As a player, I want to search for nearby QR codes by using geolocation.|11|High|
+|US 05.02.01|As a player, I want to search for nearby QR codes by using geolocation.|11|High|
 |US 06.01.01|As a player, I want to see a map of geo-locations of nearby QR codes.|10|High|
-|US 07.0X.01|As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.|2|Low|
-|US 07.0X.01|As a player, I want to see game-wide high scores of all players.|7|Medium|
-|US 07.0X.01|As a player, I want an estimate of my ranking for the highest scoring unique QR code.|5|Medium|
-|US 07.0X.01|As a player, I want an estimate of my ranking for the total number of QR codes scanned.|7|Medium|
-|US 08.0X.01|As a player, I want to be able to decline recording geolocation for privacy reasons.|2|Low|
-|US 08.0X.01|As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.|1|Low|
-|US 09.0X.01|As an owner, I want to be able to delete QR codes that are bad or malicious.|8|High|
-|US 09.0X.01|As an owner, I want to be able to delete players.|1|Low|
-|US 09.0X.01|As an owner, I don’t want to store big images online.|2|Low|
+|US 07.01.01|As a player, I want an estimate of my ranking for a total sum of scores of QR codes scanned.|2|Low|
+|US 07.02.01|As a player, I want to see game-wide high scores of all players.|7|Medium|
+|US 07.03.01|As a player, I want an estimate of my ranking for the highest scoring unique QR code.|5|Medium|
+|US 07.04.01|As a player, I want an estimate of my ranking for the total number of QR codes scanned.|7|Medium|
+|US 08.01.01|As a player, I want to be able to decline recording geolocation for privacy reasons.|2|Low|
+|US 08.02.01|As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.|1|Low|
+|US 09.01.01|As an owner, I want to be able to delete QR codes that are bad or malicious.|8|High|
+|US 09.02.01|As an owner, I want to be able to delete players.|1|Low|
+|US 09.03.01|As an owner, I don’t want to store big images online.|2|Low|
 
