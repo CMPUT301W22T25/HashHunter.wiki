@@ -21,13 +21,14 @@
 - Storyboard Sequences: added more arrows from app-bar to increase clarity
 - Object-oriented design: Move some classes from 'Model' type into 'Controller' type
 2. [Code Base of Prototype](https://github.com/CMPUT301W22T25/HashHunter)
-3. Code Documentation: ### need to generate javadoc ###
-4. Test cases: 
-- include tests for the following classes:
-  - Scanner (GameCodePointsController): check correctness of QR code points calculation
-5. Object-Oriented Design: ### upload updated UML as png ###
+3. Code Documentation: Javadoc in each class
+4. [Test cases](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter)
+5. [Object-Oriented Design](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML.drawio.png)
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. User Interface Mockups and Storyboard Sequences
 8. Sprint Planning and Reviews
 9. Demonstration
-10. Tool use: Github (Project, Wiki, Repo), Discord,
+10. Tool use: 
+- Github (Project, Wiki, Repo)
+- Firebase (Firestore, Firebase Storage)
+- JUnit
