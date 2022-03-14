@@ -30,5 +30,5 @@
 9. Demonstration: On Thursday lab
 10. Tool use: 
 - Github (Project, Wiki, Repo)
-- Firebase (Firestore, Firebase Storage) [Database](https://console.firebase.google.com/u/0/project/hashhunterdb/firestore/data/)
+- [Firebase (Firestore, Firebase Storage)](https://console.firebase.google.com/u/0/project/hashhunterdb/firestore/data/)
 - JUnit
