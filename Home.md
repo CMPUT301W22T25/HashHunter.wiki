@@ -26,8 +26,8 @@
 5. [Object-Oriented Design](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML.drawio.png)
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. User Interface Mockups and Storyboard Sequences
-8. Sprint Planning and Reviews
-9. Demonstration
+8. Sprint Planning and Reviews: check meeting minutes for notes
+9. Demonstration: On lab
 10. Tool use: 
 - Github (Project, Wiki, Repo)
 - Firebase (Firestore, Firebase Storage)
