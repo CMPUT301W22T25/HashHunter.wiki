@@ -25,7 +25,7 @@
 4. [Test cases](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter)
 5. [Object-Oriented Design](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML.drawio.png)
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
-7. User Interface Mockups and Storyboard Sequences
+7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T25/HashHunter/wiki/UI-and-Storyboard)
 8. Sprint Planning and Reviews: check meeting minutes for notes
 9. Demonstration: On lab
 10. Tool use: 
