@@ -27,7 +27,7 @@
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T25/HashHunter/wiki/UI-and-Storyboard)
 8. Sprint Planning and Reviews: check meeting minutes for notes
-9. Demonstration: On lab
+9. Demonstration: On Thursday lab
 10. Tool use: 
 - Github (Project, Wiki, Repo)
 - Firebase (Firestore, Firebase Storage) [Database](https://console.firebase.google.com/u/0/project/hashhunterdb/firestore/data/)
