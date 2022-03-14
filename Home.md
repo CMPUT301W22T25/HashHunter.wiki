@@ -18,12 +18,16 @@
 
 # Project Part 3 Submission
 1. Addressing Feedback
-2. [Code Base of Prototype]()
-3. Code Documentation
-4. 
-5. Object-Oriented Design
-6. Product Backlog
+- Storyboard Sequences: added more arrows from app-bar to increase clarity
+- Object-oriented design: Move some classes from 'Model' type into 'Controller' type
+2. [Code Base of Prototype](https://github.com/CMPUT301W22T25/HashHunter)
+3. Code Documentation: ### need to generate javadoc ###
+4. Test cases: 
+- include tests for the following classes:
+  - Scanner (GameCodePointsController): check correctness of QR code points calculation
+5. Object-Oriented Design: ### upload updated UML as png ###
+6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. User Interface Mockups and Storyboard Sequences
 8. Sprint Planning and Reviews
 9. Demonstration
-10. Tool use
+10. Tool use: Github (Project, Wiki, Repo), Discord,
