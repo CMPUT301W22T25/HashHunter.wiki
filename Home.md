@@ -22,7 +22,7 @@
 - Object-oriented design: Move some classes from 'Model' type into 'Controller' type
 2. [Code Base of Prototype](https://github.com/CMPUT301W22T25/HashHunter)
 3. Code Documentation: Javadoc in each class
-4. [Test cases](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter)
+4. Test cases: [Unit test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter), [Android test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/androidTest/java/com/example/hashhunter)
 5. Object-Oriented Design: [UML Diagram](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML.png)
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T25/HashHunter/wiki/UI-and-Storyboard)
