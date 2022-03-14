@@ -23,7 +23,7 @@
 2. [Code Base of Prototype](https://github.com/CMPUT301W22T25/HashHunter)
 3. Code Documentation: Javadoc in each class
 4. [Test cases](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter)
-5. [Object-Oriented Design](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML.drawio.png)
+5. Object-Oriented Design: [UML Diagram](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML.png)
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T25/HashHunter/wiki/UI-and-Storyboard)
 8. Sprint Planning and Reviews: check meeting minutes for notes
