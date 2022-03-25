@@ -5,7 +5,7 @@
 * Add Firebase Controller.
 * Intent tests for every activity.
 * Firebase callback for the leaderboard.
-* Dimas: working on opening a profile using
+* Dimas: working on opening a profile using code
 * Juan: profile activity
 * Gurveer: owner activity
 * Stuart: QR codes using hash and location, replace QR codes using hash digits
