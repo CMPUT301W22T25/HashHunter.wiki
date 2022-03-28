@@ -3,6 +3,7 @@
 * make more tests
 * update UML and UI 
 * clean up collection
+* next meeting: Tuesday, 10:15 PM
 * action plan
   * Gurveer: admin functionality (deleting qr codes)
   * Stuart: uploading qr code to firestore
