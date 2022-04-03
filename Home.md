@@ -35,7 +35,11 @@
 
 # Project Part 4 Submission
 1. Addressing Feedback
-- 
+- leaderboard now shows properly
+- add more comments and javadoc to all classes
+- TODO: add multiplicities in UML diagram
+- create firebase controller class to follow MVC design
+- more frequent pr to decrease the size of each pr
 2. [Code Base of Prototype](https://github.com/CMPUT301W22T25/HashHunter)
 3. Code Documentation: Javadoc in each class
 4. Test cases: [Unit test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter), [Android test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/androidTest/java/com/example/hashhunter)
