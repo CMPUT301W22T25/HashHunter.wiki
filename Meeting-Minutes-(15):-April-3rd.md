@@ -18,6 +18,7 @@
 ---
 # Demo notes
 * outline:
+0. Dashboard (introduction of apps)
 1. Scanning QR code -> Profile code [Dimas]
 2. Profile -> QRVisualizer [Juan]
 3. Scanning QR code -> Profile code (but same hash) [Stuart]
