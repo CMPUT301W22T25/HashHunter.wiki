@@ -44,7 +44,7 @@
 3. Code Documentation: Javadoc in each class.
 - Javadocs generated at app/build/outputs/javadoc
 4. Test cases: [Unit test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter), [Android test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/androidTest/java/com/example/hashhunter)
-5. Object-Oriented Design: [UML Diagram]()
+5. Object-Oriented Design: [UML Diagram](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML%20Part%204.drawio.png), [CRC Cards](link to CRC cards)
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T25/HashHunter/wiki/UI-and-Storyboard)
 8. Sprint Planning and Reviews: check meeting minutes for notes
