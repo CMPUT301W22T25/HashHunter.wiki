@@ -10,9 +10,9 @@
 - LeaderboardAdapter ✓
 - ProfileActivity ✓
 - QRAdapter ✓
-- QRCommentAdapter
-- QRVisualizerActvity
-- QRVisualizerAdapter
+- QRCommentAdapter ✓
+- QRVisualizerActvity ✓
+- QRVisualizerAdapter ✓
 ## Missing testing:
 -
 ---
