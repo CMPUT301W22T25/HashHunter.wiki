@@ -9,7 +9,7 @@
 - PlayerDataController ✓
 - LeaderboardAdapter ✓
 - ProfileActivity ✓
-- QRAdapter
+- QRAdapter ✓
 - QRCommentAdapter
 - QRVisualizerActvity
 - QRVisualizerAdapter
@@ -18,4 +18,12 @@
 ---
 # Demo notes
 * outline:
-1. 
+1. Scanning QR code -> Profile code [Dimas]
+2. Profile -> QRVisualizer [Juan]
+3. Scanning QR code -> Profile code (but same hash) [Stuart]
+4. Explore: different kind of leaderboard [Aaron]
+5. Explore: search by username and search by code [Aaron]
+6. Maps -> QRVisualizer [Aagaman]
+7. Owner: delete player and code [Gurveer]
+* appendix (shown in the slide but not played unless asked)
+1. login player, register player, login owner
