@@ -47,7 +47,7 @@
 5. Object-Oriented Design: [UML Diagram](https://github.com/CMPUT301W22T25/HashHunter/blob/main/doc/HashHunter%20UML%20Part%204.drawio.png), [CRC Cards](https://github.com/CMPUT301W22T25/HashHunter/wiki/CRC-Cards)
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W22T25/HashHunter/wiki/UI-and-Storyboard)
-8. Sprint Planning and Reviews: check meeting minutes for notes
+8. Sprint Planning and Reviews: check [meeting minutes](https://github.com/CMPUT301W22T25/HashHunter/wiki/Meeting-Minutes-Links) for notes
 9. Demonstration: On Thursday, April 7th
 10. Tool use: 
 - Github (Project, Wiki, Repo)
