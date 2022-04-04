@@ -104,7 +104,7 @@
 		- Add comment to a GameCode
 		- Option to delete GameCode if owner
 # FirestoreController (Controller for database operations)
-	- Collaborator: GameCode, Photo, Location, Comment, PlayerList
+	- Collaborator: GameCode, Photo, Location, Comment, Player
 	- Responsibilities
                 - retrieve and add data to the database
 # QRVisualizerActivity (View for GameCode)
