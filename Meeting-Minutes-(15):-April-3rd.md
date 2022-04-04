@@ -4,7 +4,7 @@
 * merge to develop and main
 ---
 # Missing parts (April 3rd, 10PM)
-Missing javadoc:
+## Missing javadoc:
 - CustomComparator ✓
 - PlayerDataController ✓
 - LeaderboardAdapter ✓
@@ -13,7 +13,7 @@ Missing javadoc:
 - QRCommentAdapter
 - QRVisualizerActvity
 - QRVisualizerAdapter
-Missing testing:
+## Missing testing:
 -
 ---
 # Demo notes
