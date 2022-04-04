@@ -10,7 +10,7 @@
 	- Responsibilities
 		- Is a player
 		- Delete QR codes, players
-# PlayerList (Model for Player list)
+# PlayerList (Controller for Player list)
 	- Collaborator: Player, SearchActivity, ExploreActivity
 	- Responsibilities
 		- Keep a list of players
@@ -97,9 +97,20 @@
 		- Link to corresponding CodeActivity page
 		- Generate status QR code to link to profile
 		- Option to delete player if owner
-# CodeActivity (Controller/view for GameCode)
-	- Collaborator: GameCode, Photo, Location
+# GameCodeController (Controller/view for GameCode)
+	- Collaborator: GameCode, Photo, Location, Comment
 	- Responsibilities
 		- Display information about GameCode
 		- Add comment to a GameCode
 		- Option to delete GameCode if owner
+# FirestoreController (Controller for database operations)
+	- Collaborator: GameCode, Photo, Location, Comment, PlayerList
+	- Responsibilities
+                - retrieve and add data to the database
+# QRVisualizerActivity (View for GameCode)
+        - Collaborator: GameCode, Comment, Photo, Location
+                - display a QR code with comments, photos and a location
+
+
+        
+
