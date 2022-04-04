@@ -41,7 +41,8 @@
 - create firebase controller class to follow MVC design
 - more frequent pr to decrease the size of each pr
 2. [Code Base of Prototype](https://github.com/CMPUT301W22T25/HashHunter)
-3. Code Documentation: Javadoc in each class
+3. Code Documentation: Javadoc in each class.
+- Javadocs generated at app/build/outputs/javadoc
 4. Test cases: [Unit test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/test/java/com/example/hashhunter), [Android test](https://github.com/CMPUT301W22T25/HashHunter/tree/main/app/src/androidTest/java/com/example/hashhunter)
 5. Object-Oriented Design: [UML Diagram]()
 6. [Product Backlog](https://github.com/CMPUT301W22T25/HashHunter/projects/1)
