@@ -54,3 +54,5 @@
 - Github (Project, Wiki, Repo)
 - [Firebase (Firestore, Firebase Storage)](https://console.firebase.google.com/u/0/project/hashhunterdb/firestore/data/)
 - JUnit
+# Final Presentation
+[Presentation Link](https://docs.google.com/presentation/d/1iYUqqLOYT7hv2-30kUf-nlMTnv8LCFK7DQ4CUSi0ezw/edit?usp=sharing)
